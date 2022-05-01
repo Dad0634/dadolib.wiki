@@ -11,3 +11,14 @@ in cui:
 * **num** sarà la variabile in cui verrà salvato il numero di caratteri che è stato inserito
 * **parole** sarà il vettore di stringhe in cui salvare le stringhe inserite dall'utente
 * **max** sarà il numero massimo di elementi inseribili nel vettore
+
+## Leggi Interi
+si richiama con il comando leggi_int
+
+La procedura deve essere richiamata in questo modo:
+
+leggi_int(num, max);
+
+in cui:
+* **num** sarà il vettore in cui salvare i numeri inseriti dall'utente
+* **max** sarà il numero massimo di elementi inseribili nel vettore
