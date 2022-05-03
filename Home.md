@@ -22,3 +22,25 @@ leggi_int(num, max);
 in cui:
 * **num** sarà il vettore in cui salvare i numeri inseriti dall'utente
 * **max** sarà il numero massimo di elementi inseribili nel vettore
+
+## Ordina Interi
+si richiama con il comando bubble_sort_int
+
+La procedura deve essere richiamata in questo modo:
+
+bubble_sort_int(a[], m)
+
+in cui:
+* **a[]** sarà il vettore da ordinare che verrà passato alla procedura
+* **m** sarà il numero di elementi presenti nel vettore
+
+## Ordina Stringhe
+si richiama con il comando bubble_sort_char
+
+La procedura deve essere richiamata in questo modo:
+
+bubble_sort_int(a[], m)
+
+in cui:
+* **a[]** sarà il vettore da ordinare che verrà passato alla procedura
+* **m** sarà il numero di elementi presenti nel vettore
