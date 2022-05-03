@@ -31,7 +31,7 @@ La procedura deve essere richiamata in questo modo:
 bubble_sort_int(a[], m)
 
 in cui:
-* **a[]** sarà il vettore da ordinare che verrà passato alla procedura
+* **a[]** sarà il vettore di interi da ordinare che verrà passato alla procedura
 * **m** sarà il numero di elementi presenti nel vettore
 
 ## Ordina Stringhe
@@ -39,8 +39,8 @@ si richiama con il comando bubble_sort_char
 
 La procedura deve essere richiamata in questo modo:
 
-bubble_sort_int(a[], m)
+bubble_sort_str(arr[][MAX], n)
 
 in cui:
-* **a[]** sarà il vettore da ordinare che verrà passato alla procedura
+* **arr[]** sarà il vettore di stringhe da ordinare che verrà passato alla procedura
 * **m** sarà il numero di elementi presenti nel vettore
